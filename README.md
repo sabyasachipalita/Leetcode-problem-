@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1470-shuffle-the-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1720-decode-xored-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1720-decode-xored-array) |
+| [1732-find-the-highest-altitude](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2190-most-frequent-number-following-key-in-an-array) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0209-minimum-size-subarray-sum) |
 | [0525-contiguous-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0525-contiguous-array) |
+| [1732-find-the-highest-altitude](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1732-find-the-highest-altitude) |
 | [3903-smallest-stable-index-i](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/3903-smallest-stable-index-i) |
 ## Counting Sort
 |  |
