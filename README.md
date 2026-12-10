@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3379-transformed-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/3379-transformed-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/3498-reverse-degree-of-a-string) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2404-most-frequent-even-element) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3046-split-the-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/3046-split-the-array) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1331-rank-transform-of-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2404-most-frequent-even-element) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [3046-split-the-array](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/3046-split-the-array) |
