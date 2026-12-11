@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0027-remove-element) |
+| [0049-group-anagrams](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0119-pascals-triangle-ii) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0205-isomorphic-strings) |
 | [0347-top-k-frequent-elements](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0347-top-k-frequent-elements) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0451-sort-characters-by-frequency) |
@@ -160,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0058-length-of-last-word) |
 | [0205-isomorphic-strings](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0205-isomorphic-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0451-sort-characters-by-frequency) |
