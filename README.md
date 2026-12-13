@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0657-robot-return-to-origin](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0657-robot-return-to-origin) |
 | [0692-top-k-frequent-words](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0692-top-k-frequent-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/0821-shortest-distance-to-a-character) |
+| [1844-replace-all-digits-with-characters](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/sabyasachipalita/Leetcode-problem-/tree/master/2278-percentage-of-letter-in-string) |
